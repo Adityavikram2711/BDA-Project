@@ -1,0 +1,5 @@
+- [x] Create Smart Contract (`RealEstate.sol`)
+- [x] Create Frontend Markup (`index.html`)
+- [x] Create Frontend Styles (`style.css`)
+- [x] Create Frontend Logic (`app.js`)
+- [x] Verify Code Correctness
